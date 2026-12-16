@@ -700,7 +700,7 @@ class ContainerCollection(Collection):
                 The key is the name of the network.
                 Defaults to ``None``.
 
-                Used in conjuction with ``network``.
+                Used in conjunction with ``network``.
 
                 Incompatible with ``network_mode``.
             oom_kill_disable (bool): Whether to disable OOM killer.
